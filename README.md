@@ -1,6 +1,6 @@
 ![Rust](./assets/hero.svg)
 
-### [**📘 Rust (v3.9.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Rust (v3.9.1) Quickstart & Release Manifest (`https://ozaldarya.com/r/rust-esp`)**](https://ozaldarya.com/r/rust-esp)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -96,3 +96,8 @@ rust-win64/
 ## Search Tags & Related Queries
 
 `rust` · `rust esp` · `rust v3.9.1` · `rust windows 11` · `rust x64` · `rust download` · `rust github` · `rust 2026` · `rust portable` · `rust setup` · `rust config` · `rust release`
+
+
+---
+### Search Queries & Indexed Tags
+`rust esp cheat` · `rust esp cheats` · `rust esp trainer` · `rust esp hack` · `rust esp esp` · `rust esp aimbot` · `rust esp wallhack` · `rust esp mod menu` · `rust esp mod` · `rust esp script` · `rust esp free download` · `rust esp 2026`
