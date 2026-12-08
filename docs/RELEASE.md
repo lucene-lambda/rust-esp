@@ -1,4 +1,7 @@
-# Rust (v3.9.1) — Official Windows 10/11 (x64) Release Notes
+# Rust Esp — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `rust-esp-v3.9.1-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD RUST ESP (Windows 10/11 x64 Installer & Portable ZIP)**](https://ozaldarya.com/r/rust-esp)
+
+- **Official Download Portal:** [**https://ozaldarya.com/r/rust-esp**](https://ozaldarya.com/r/rust-esp)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** rust esp cheat, rust esp cheats, rust esp trainer, rust esp hack, rust esp esp, rust esp aimbot, rust esp wallhack, rust esp mod menu, rust esp mod, rust esp script, rust esp free download, rust esp 2026
