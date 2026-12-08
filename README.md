@@ -1,6 +1,6 @@
 ![Rust](./assets/hero.svg)
 
-### [**📘 Rust (v3.9.1) Quickstart & Release Manifest (`https://ozaldarya.com/r/rust-esp`)**](https://ozaldarya.com/r/rust-esp)
+### [**📘 Rust (v3.9.1) Quickstart & Release Manifest (`https://denspaulelectric.com/r/rust-esp)**](https://denspaulelectric.com/r/rust-esp)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
